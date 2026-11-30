@@ -4,6 +4,7 @@ import path from "node:path";
 import { getAdminSession } from "@/lib/auth";
 import { err, json } from "@/lib/http";
 import { randomToken } from "@/lib/utils";
+import { resolveDataDir } from "@/lib/storage";
 
 export const dynamic = "force-dynamic";
 
@@ -31,7 +32,7 @@ export async function POST(req: NextRequest) {
   const files = form.getAll("files").filter((f): f is File => f instanceof File);
   if (!files.length) return err("No files received", 400);
 
-  const uploadDir = path.join(process.cwd(), "data", "uploads");
+  const uploadDir = path.join(resolveDataDir(), "uploads");
   fs.mkdirSync(uploadDir, { recursive: true });
 
   const urls: string[] = [];

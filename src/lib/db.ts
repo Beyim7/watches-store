@@ -3,13 +3,14 @@ import path from "node:path";
 import Database from "better-sqlite3";
 import { SCHEMA_SQL } from "./schema";
 import { runSeed } from "./seed";
+import { resolveDataDir } from "./storage";
 
 export type DB = InstanceType<typeof Database>;
 
 const globalForDb = globalThis as unknown as { __wsDb?: DB };
 
 function createDb(): DB {
-  const dir = path.join(process.cwd(), "data");
+  const dir = resolveDataDir();
   fs.mkdirSync(dir, { recursive: true });
   const db = new Database(path.join(dir, "store.db"));
   db.pragma("journal_mode = WAL");

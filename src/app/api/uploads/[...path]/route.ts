@@ -2,6 +2,7 @@ import { NextRequest } from "next/server";
 import fs from "node:fs";
 import path from "node:path";
 import { err } from "@/lib/http";
+import { resolveDataDir } from "@/lib/storage";
 
 export const dynamic = "force-dynamic";
 
@@ -19,8 +20,9 @@ export async function GET(_req: NextRequest, ctx: { params: Promise<{ path: stri
   const name = parts.join("/");
   if (!name || name.includes("..") || name.includes("/")) return err("Not found", 404);
 
-  const filePath = path.join(process.cwd(), "data", "uploads", name);
-  if (!filePath.startsWith(path.join(process.cwd(), "data", "uploads"))) return err("Not found", 404);
+  const uploadsRoot = path.join(resolveDataDir(), "uploads");
+  const filePath = path.join(uploadsRoot, name);
+  if (!filePath.startsWith(uploadsRoot)) return err("Not found", 404);
 
   try {
     const stat = fs.statSync(filePath);
