@@ -101,53 +101,50 @@ export default function HomePage() {
   return (
     <>
       {/* ============ HERO ============ */}
-      <section className="relative overflow-hidden bg-ink text-white dark:bg-black">
+      <section className="relative overflow-hidden bg-elev text-fg">
         <div className="absolute inset-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={hero?.images[0] ?? "/products/p-01.jpg"}
             alt=""
-            className="h-full w-full object-cover object-[70%_center] opacity-70"
+            className="h-full w-full object-cover object-[70%_center] opacity-90"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/85 to-black/20 lg:to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/30" />
+          <div className="absolute inset-0 bg-gradient-to-r from-elev via-elev/90 to-elev/20 lg:to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-elev/60 via-transparent to-elev/25" />
         </div>
 
-        <div className="container-x relative flex min-h-[82vh] flex-col justify-center py-24 lg:min-h-[88vh]">
+        <div className="container-x relative flex min-h-[76vh] flex-col justify-center py-20 lg:min-h-[82vh]">
           <Reveal className="max-w-2xl">
-            <p className="eyebrow text-gold-light">The Obsidian Reserve · 2026 Edition</p>
-            <h1 className="mt-5 font-display text-5xl font-semibold leading-[1.04] tracking-tight sm:text-6xl lg:text-7xl">
+            <p className="eyebrow">The Obsidian Reserve · 2026 Edition</p>
+            <h1 className="mt-5 font-display text-5xl font-semibold leading-[1.06] tracking-tight sm:text-6xl lg:text-7xl">
               Timeless
-              <span className="block italic text-gold-light">by design.</span>
+              <span className="block italic text-gold">by design.</span>
             </h1>
-            <p className="mt-6 max-w-lg text-base leading-relaxed text-stone-300 sm:text-lg">
+            <p className="mt-6 max-w-lg text-base leading-relaxed text-muted sm:text-lg">
               Independent watchmaking for those who measure life in moments, not minutes.
-              Hand-finished movements, certified movements, delivered to your door.
+              Hand-finished movements, delivered to your door.
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <Link href="/shop" className="btn-gold px-8 py-4 text-sm">
                 Shop the collection <ArrowRight size={16} />
               </Link>
-              <Link
-                href="/shop?category=limited"
-                className="btn border border-white/30 px-8 py-4 text-sm text-white transition hover:border-gold hover:text-gold active:scale-[0.98]"
-              >
+              <Link href="/shop?category=limited" className="btn-ghost px-8 py-4 text-sm">
                 Limited editions
               </Link>
             </div>
 
-            <dl className="mt-14 grid max-w-lg grid-cols-3 gap-6 border-t border-white/15 pt-7">
+            <dl className="mt-14 grid max-w-lg grid-cols-3 gap-6 border-t border-line pt-7">
               {[
                 { value: 27, suffix: "+", label: "Years of craft" },
                 { value: 52, suffix: "k+", label: "Collectors served" },
                 { value: 4.9, suffix: "", label: "Average rating", decimals: 1 },
               ].map((s) => (
                 <div key={s.label}>
-                  <dd className="font-display text-3xl font-semibold text-white">
+                  <dd className="font-display text-3xl font-semibold text-fg">
                     <Counter value={s.value} suffix={s.suffix} decimals={s.decimals ?? 0} />
                   </dd>
-                  <dt className="mt-1 text-[11px] font-medium uppercase tracking-wider text-stone-400">
+                  <dt className="mt-1 text-[11px] font-medium uppercase tracking-wider text-muted">
                     {s.label}
                   </dt>
                 </div>
@@ -157,7 +154,7 @@ export default function HomePage() {
         </div>
 
         <div className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 lg:flex">
-          <span className="text-[10px] font-semibold uppercase tracking-[0.3em] text-white/50">
+          <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-muted">
             Scroll
           </span>
           <span className="h-10 w-px animate-pulseSoft bg-gradient-to-b from-gold to-transparent" />
@@ -321,7 +318,7 @@ export default function HomePage() {
       <section className="border-y border-line bg-elev py-20 sm:py-24">
         <div className="container-x">
           <Reveal className="mb-12 text-center">
-            <p className="eyebrow">The AURELIA standard</p>
+            <p className="eyebrow">The Waleed Watches standard</p>
             <h2 className="mt-2.5 font-display text-3xl font-semibold sm:text-4xl">Why choose us</h2>
           </Reveal>
           <Stagger className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">

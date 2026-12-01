@@ -132,7 +132,7 @@ export function PageFade({ children, className }: { children: ReactNode; classNa
 
 /** Loading skeleton with shimmer. */
 export function Skeleton({ className }: { className?: string }) {
-  return <div className={cn("skeleton rounded-lg", className)} aria-hidden />;
+  return <div className={cn("skeleton rounded-xl", className)} aria-hidden />;
 }
 
 export function ProductCardSkeleton() {

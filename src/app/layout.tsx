@@ -9,13 +9,13 @@ import { Toaster } from "sonner";
 import { CartProvider } from "@/components/cart";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://aurelia.watch"),
+  metadataBase: new URL("https://waleedwatches.com"),
   title: {
-    default: "AURELIA — Premium Watches & Fine Timepieces",
-    template: "%s | AURELIA",
+    default: "Waleed Watches — Premium Watches & Fine Timepieces",
+    template: "%s | Waleed Watches",
   },
   description:
-    "Discover AURELIA's collection of luxury, automatic, chronograph and sports watches. Free worldwide shipping over $500, 2-year warranty and 30-day returns.",
+    "Discover Waleed Watches's collection of luxury, automatic, chronograph and sports watches. Free worldwide shipping over $500, 2-year warranty and 30-day returns.",
   keywords: [
     "luxury watches",
     "automatic watches",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "premium timepieces",
   ],
   openGraph: {
-    title: "AURELIA — Premium Watches & Fine Timepieces",
+    title: "Waleed Watches — Premium Watches & Fine Timepieces",
     description: "Timeless instruments, crafted for the discerning.",
     type: "website",
   },

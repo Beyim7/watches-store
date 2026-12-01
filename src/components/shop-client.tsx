@@ -194,7 +194,7 @@ export function ShopClient({
             <button
               onClick={() => update({ category: undefined })}
               className={cn(
-                "flex w-full items-center justify-between rounded-lg px-2.5 py-2 text-sm transition",
+                "flex w-full items-center justify-between rounded-xl px-2.5 py-2 text-sm transition",
                 !filters.category ? "bg-gold-soft font-semibold text-gold-dark dark:text-gold" : "text-muted hover:bg-elev hover:text-fg"
               )}
             >
@@ -206,7 +206,7 @@ export function ShopClient({
               <button
                 onClick={() => update({ category: filters.category === c.slug ? undefined : c.slug })}
                 className={cn(
-                  "flex w-full items-center justify-between rounded-lg px-2.5 py-2 text-sm transition",
+                  "flex w-full items-center justify-between rounded-xl px-2.5 py-2 text-sm transition",
                   filters.category === c.slug ? "bg-gold-soft font-semibold text-gold-dark dark:text-gold" : "text-muted hover:bg-elev hover:text-fg"
                 )}
               >
@@ -243,7 +243,7 @@ export function ShopClient({
           <li>
             <button
               onClick={() => update({ brand: undefined })}
-              className={cn("block w-full rounded-lg px-2.5 py-1.5 text-left text-sm transition", !filters.brand ? "font-semibold text-gold" : "text-muted hover:text-fg")}
+              className={cn("block w-full rounded-xl px-2.5 py-1.5 text-left text-sm transition", !filters.brand ? "font-semibold text-gold" : "text-muted hover:text-fg")}
             >
               All brands
             </button>
@@ -252,7 +252,7 @@ export function ShopClient({
             <li key={b}>
               <button
                 onClick={() => update({ brand: filters.brand === b ? undefined : b })}
-                className={cn("block w-full rounded-lg px-2.5 py-1.5 text-left text-sm transition", filters.brand === b ? "font-semibold text-gold" : "text-muted hover:text-fg")}
+                className={cn("block w-full rounded-xl px-2.5 py-1.5 text-left text-sm transition", filters.brand === b ? "font-semibold text-gold" : "text-muted hover:text-fg")}
               >
                 {b}
               </button>
@@ -287,7 +287,7 @@ export function ShopClient({
               const max = priceDraft.max ? Math.round(Number(priceDraft.max) * 100) : undefined;
               update({ minPrice: Number.isFinite(min as number) ? min : undefined, maxPrice: Number.isFinite(max as number) ? max : undefined });
             }}
-            className="rounded-lg bg-ink px-3 py-2.5 text-xs font-bold text-white transition hover:bg-gold dark:bg-white dark:text-ink"
+            className="rounded-xl bg-ink px-3 py-2.5 text-xs font-bold text-white transition hover:bg-gold dark:bg-white dark:text-ink"
           >
             Go
           </button>
@@ -358,7 +358,7 @@ export function ShopClient({
             <button
               key={r}
               onClick={() => update({ minRating: filters.minRating === r ? undefined : r })}
-              className={cn("flex w-full items-center gap-2 rounded-lg px-2.5 py-1.5 text-sm transition", filters.minRating === r ? "bg-gold-soft font-semibold" : "text-muted hover:text-fg")}
+              className={cn("flex w-full items-center gap-2 rounded-xl px-2.5 py-1.5 text-sm transition", filters.minRating === r ? "bg-gold-soft font-semibold" : "text-muted hover:text-fg")}
             >
               <Stars rating={r} size={12} /> &amp; up
             </button>
@@ -404,7 +404,7 @@ export function ShopClient({
             setPriceDraft({ min: "", max: "" });
             update({ q: undefined, brand: undefined, category: undefined, gender: undefined, type: undefined, color: undefined, minPrice: undefined, maxPrice: undefined, inStock: false, minRating: undefined, flag: undefined });
           }}
-          className="w-full rounded-lg border border-line py-2.5 text-xs font-bold uppercase tracking-wider text-muted transition hover:border-red-400 hover:text-red-500"
+          className="w-full rounded-xl border border-line py-2.5 text-xs font-bold uppercase tracking-wider text-muted transition hover:border-red-400 hover:text-red-500"
         >
           Clear all filters
         </button>

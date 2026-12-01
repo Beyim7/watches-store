@@ -47,7 +47,7 @@ export default function CartPage() {
         <EmptyState
           icon={<ShoppingBag size={24} />}
           title="Your bag is empty"
-          description="Every great collection starts with a single piece. Explore the AURELIA catalogue."
+          description="Every great collection starts with a single piece. Explore the Waleed Watches catalogue."
           action={
             <Link href="/shop" className="btn-gold">
               Browse watches
@@ -184,7 +184,7 @@ export default function CartPage() {
           </form>
 
           {coupon && (
-            <div className="mt-3 flex items-center justify-between rounded-lg bg-gold-soft px-3 py-2.5 text-sm">
+            <div className="mt-3 flex items-center justify-between rounded-xl bg-gold-soft px-3 py-2.5 text-sm">
               <span className="flex items-center gap-2 font-semibold text-gold-dark dark:text-gold">
                 <Check size={14} /> {coupon.code}
               </span>

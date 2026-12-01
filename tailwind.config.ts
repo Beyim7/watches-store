@@ -14,11 +14,11 @@ const config: Config = {
         elev: "rgb(var(--elev) / <alpha-value>)",
         "gold-soft": "rgb(var(--gold-soft) / <alpha-value>)",
         gold: {
-          DEFAULT: "#b08d57",
-          light: "#d4b896",
-          dark: "#8a6d43",
+          DEFAULT: "#b89a6b",
+          light: "#dcc7a4",
+          dark: "#97794f",
         },
-        ink: "#0a0a0b",
+        ink: "#232326",
       },
       fontFamily: {
         display: ["'Playfair Display'", "Georgia", "serif"],
@@ -46,9 +46,9 @@ const config: Config = {
         pulseSoft: "pulseSoft 2.4s ease-in-out infinite",
       },
       boxShadow: {
-        soft: "0 18px 50px -18px rgba(0,0,0,0.22)",
-        card: "0 2px 14px rgba(0,0,0,0.06)",
-        lift: "0 24px 60px -20px rgba(0,0,0,0.28)",
+        soft: "0 18px 44px -20px rgba(60,50,40,0.18)",
+        card: "0 2px 14px rgba(60,50,40,0.06)",
+        lift: "0 22px 54px -22px rgba(60,50,40,0.22)",
       },
       transitionTimingFunction: {
         elegant: "cubic-bezier(0.22, 1, 0.36, 1)",

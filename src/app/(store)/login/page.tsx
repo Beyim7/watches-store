@@ -55,11 +55,11 @@ function LoginInner() {
               <Lock size={20} />
             </div>
             <h1 className="font-display text-2xl font-semibold sm:text-3xl">Welcome back</h1>
-            <p className="mt-1.5 text-sm text-muted">Sign in to your AURELIA account</p>
+            <p className="mt-1.5 text-sm text-muted">Sign in to your Waleed Watches account</p>
           </div>
 
           {error && (
-            <p className="mb-4 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm font-medium text-red-700 dark:border-red-900 dark:bg-red-950/40 dark:text-red-400">
+            <p className="mb-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-medium text-red-700 dark:border-red-900 dark:bg-red-950/40 dark:text-red-400">
               {error}
             </p>
           )}
@@ -107,7 +107,7 @@ function LoginInner() {
           </form>
 
           <p className="mt-5 text-center text-sm text-muted">
-            New to AURELIA?{" "}
+            New to Waleed Watches?{" "}
             <Link href={`/register${next !== "/account" ? `?next=${encodeURIComponent(next)}` : ""}`} className="font-semibold text-gold hover:underline">
               Create an account
             </Link>
@@ -116,7 +116,7 @@ function LoginInner() {
           <div className="mt-6 rounded-xl bg-elev p-4 text-center text-xs leading-relaxed text-muted">
             <p className="font-semibold text-fg">Demo credentials</p>
             <p className="mt-1 font-mono">Customer: sara.khan@example.com · Customer@123</p>
-            <p className="font-mono">Manager: admin@aurelia.watch · Admin@1234</p>
+            <p className="font-mono">Manager: admin@waleedwatches.com · Admin@1234</p>
             <Link href="/admin/login" className="mt-2 inline-block font-semibold text-gold hover:underline">
               Go to manager login →
             </Link>

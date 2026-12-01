@@ -171,9 +171,9 @@ export function Navbar({
             >
               <Menu size={20} />
             </button>
-            <Link href="/" className="group flex items-baseline gap-1" aria-label="AURELIA home">
-              <span className="font-display text-xl font-semibold tracking-[0.3em] text-fg sm:text-2xl">
-                AURELIA
+            <Link href="/" className="group flex items-baseline gap-1" aria-label="Waleed Watches home">
+              <span className="font-display text-xl font-semibold tracking-[0.12em] text-fg sm:text-2xl">
+                Waleed Watches
               </span>
               <span className="h-1.5 w-1.5 rounded-full bg-gold transition group-hover:scale-125" />
             </Link>
@@ -219,7 +219,7 @@ export function Navbar({
                             <li key={c.id}>
                               <Link
                                 href={`/shop?category=${c.slug}`}
-                                className="flex items-center justify-between rounded-lg px-2 py-2 text-sm text-fg transition hover:bg-elev hover:text-gold"
+                                className="flex items-center justify-between rounded-xl px-2 py-2 text-sm text-fg transition hover:bg-elev hover:text-gold"
                               >
                                 {c.name}
                                 {typeof c.productCount === "number" && (
@@ -231,7 +231,7 @@ export function Navbar({
                         </ul>
                         <Link
                           href="/shop"
-                          className="mt-2 block rounded-lg bg-elev px-2 py-2 text-center text-xs font-semibold uppercase tracking-wider text-fg transition hover:bg-gold hover:text-white"
+                          className="mt-2 block rounded-xl bg-elev px-2 py-2 text-center text-xs font-semibold uppercase tracking-wider text-fg transition hover:bg-gold hover:text-white"
                         >
                           View all watches
                         </Link>
@@ -327,22 +327,22 @@ export function Navbar({
                     </div>
                     <div className="p-1.5">
                       {user.role === "admin" && (
-                        <Link href="/admin" className="flex items-center gap-2.5 rounded-lg px-3 py-2.5 text-sm transition hover:bg-elev">
+                        <Link href="/admin" className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm transition hover:bg-elev">
                           <LayoutDashboard size={15} /> Manager dashboard
                         </Link>
                       )}
-                      <Link href="/account" className="flex items-center gap-2.5 rounded-lg px-3 py-2.5 text-sm transition hover:bg-elev">
+                      <Link href="/account" className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm transition hover:bg-elev">
                         <User size={15} /> My account
                       </Link>
-                      <Link href="/account/orders" className="flex items-center gap-2.5 rounded-lg px-3 py-2.5 text-sm transition hover:bg-elev">
+                      <Link href="/account/orders" className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm transition hover:bg-elev">
                         <Package size={15} /> Orders
                       </Link>
-                      <Link href="/wishlist" className="flex items-center gap-2.5 rounded-lg px-3 py-2.5 text-sm transition hover:bg-elev">
+                      <Link href="/wishlist" className="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm transition hover:bg-elev">
                         <Heart size={15} /> Wishlist
                       </Link>
                       <button
                         onClick={logout}
-                        className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2.5 text-sm text-red-600 transition hover:bg-red-50 dark:hover:bg-red-950/30"
+                        className="flex w-full items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm text-red-600 transition hover:bg-red-50 dark:hover:bg-red-950/30"
                       >
                         <LogOut size={15} /> Sign out
                       </button>
@@ -385,7 +385,7 @@ export function Navbar({
               aria-label="Mobile"
             >
               <div className="flex items-center justify-between border-b border-line px-5 py-4">
-                <span className="font-display text-lg font-semibold tracking-[0.25em]">AURELIA</span>
+                <span className="font-display text-lg font-semibold tracking-[0.12em]">Waleed Watches</span>
                 <button onClick={() => setMobileOpen(false)} className="rounded-full p-2 hover:bg-elev" aria-label="Close menu">
                   <X size={19} />
                 </button>
@@ -397,7 +397,7 @@ export function Navbar({
                       <Link
                         href={l.href}
                         className={cn(
-                          "block rounded-lg px-3 py-3 text-sm font-semibold uppercase tracking-widest transition hover:bg-elev",
+                          "block rounded-xl px-3 py-3 text-sm font-semibold uppercase tracking-widest transition hover:bg-elev",
                           pathname === l.href ? "text-gold" : "text-fg"
                         )}
                       >
@@ -414,7 +414,7 @@ export function Navbar({
                     <li key={c.id}>
                       <Link
                         href={`/shop?category=${c.slug}`}
-                        className="block rounded-lg px-3 py-2.5 text-sm text-muted transition hover:bg-elev hover:text-fg"
+                        className="block rounded-xl px-3 py-2.5 text-sm text-muted transition hover:bg-elev hover:text-fg"
                       >
                         {c.name}
                       </Link>
@@ -501,7 +501,7 @@ export function Navbar({
                               onClick={() => setSearchOpen(false)}
                               className="flex items-center gap-4 rounded-xl px-3 py-3 transition hover:bg-elev"
                             >
-                              <span className="h-14 w-12 shrink-0 overflow-hidden rounded-lg bg-elev">
+                              <span className="h-14 w-12 shrink-0 overflow-hidden rounded-xl bg-elev">
                                 {h.image && (
                                   // eslint-disable-next-line @next/next/no-img-element
                                   <img src={h.image} alt="" className="h-full w-full object-cover" />
