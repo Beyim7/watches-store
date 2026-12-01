@@ -146,8 +146,8 @@ export function AdminShell({
 
   const brand = (
     <div className="flex items-center gap-2.5 px-6 py-5">
-      <Link href="/" className="font-display text-lg font-semibold tracking-[0.28em] text-white">
-        AURELIA
+      <Link href="/" className="font-display text-lg font-semibold tracking-[0.12em] text-white">
+        Waleed Watches
         <span className="ml-0.5 inline-block h-1.5 w-1.5 rounded-full bg-gold align-middle" />
       </Link>
       <span className="rounded-full border border-gold/50 px-2 py-0.5 text-[9px] font-bold uppercase tracking-widest text-gold-light">
@@ -226,7 +226,7 @@ export function AdminShell({
           <div className="flex items-center gap-3">
             <button
               onClick={() => setMobileOpen(true)}
-              className="rounded-lg p-2 transition hover:bg-elev lg:hidden"
+              className="rounded-xl p-2 transition hover:bg-elev lg:hidden"
               aria-label="Open admin menu"
             >
               <Menu size={19} />
@@ -242,7 +242,7 @@ export function AdminShell({
             <div className="relative" ref={bellRef}>
               <button
                 onClick={() => setBellOpen((v) => !v)}
-                className="relative rounded-lg p-2.5 transition hover:bg-elev"
+                className="relative rounded-xl p-2.5 transition hover:bg-elev"
                 aria-label="Notifications"
               >
                 <Bell size={18} />

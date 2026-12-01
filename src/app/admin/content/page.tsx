@@ -273,16 +273,16 @@ export default function AdminContentPage() {
                           <div className="flex gap-1.5">
                             <button
                               onClick={() => toggleBanner(b)}
-                              className="rounded-lg border border-line px-3 py-1.5 text-[11px] font-semibold text-muted hover:border-gold hover:text-gold"
+                              className="rounded-xl border border-line px-3 py-1.5 text-[11px] font-semibold text-muted hover:border-gold hover:text-gold"
                             >
                               {b.isActive ? "Hide" : "Show"}
                             </button>
-                            <button onClick={() => setBannerDraft(b)} className="rounded-lg border border-line p-2 text-muted hover:border-gold hover:text-gold" aria-label="Edit">
+                            <button onClick={() => setBannerDraft(b)} className="rounded-xl border border-line p-2 text-muted hover:border-gold hover:text-gold" aria-label="Edit">
                               <Pencil size={13} />
                             </button>
                             <button
                               onClick={() => setDeleteTarget({ kind: "banner", item: b })}
-                              className="rounded-lg border border-line p-2 text-muted hover:border-red-400 hover:text-red-500"
+                              className="rounded-xl border border-line p-2 text-muted hover:border-red-400 hover:text-red-500"
                               aria-label="Delete"
                             >
                               <Trash2 size={13} />
@@ -325,16 +325,16 @@ export default function AdminContentPage() {
                           <div className="flex gap-1.5">
                             <button
                               onClick={() => toggleTestimonial(t)}
-                              className="rounded-lg border border-line px-3 py-1.5 text-[11px] font-semibold text-muted hover:border-gold hover:text-gold"
+                              className="rounded-xl border border-line px-3 py-1.5 text-[11px] font-semibold text-muted hover:border-gold hover:text-gold"
                             >
                               {t.isActive ? "Hide" : "Show"}
                             </button>
-                            <button onClick={() => setTestDraft(t)} className="rounded-lg border border-line p-2 text-muted hover:border-gold hover:text-gold" aria-label="Edit">
+                            <button onClick={() => setTestDraft(t)} className="rounded-xl border border-line p-2 text-muted hover:border-gold hover:text-gold" aria-label="Edit">
                               <Pencil size={13} />
                             </button>
                             <button
                               onClick={() => setDeleteTarget({ kind: "testimonial", item: t })}
-                              className="rounded-lg border border-line p-2 text-muted hover:border-red-400 hover:text-red-500"
+                              className="rounded-xl border border-line p-2 text-muted hover:border-red-400 hover:text-red-500"
                               aria-label="Delete"
                             >
                               <Trash2 size={13} />

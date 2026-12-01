@@ -41,18 +41,18 @@ export function Footer({ settings }: Props) {
     <footer className="mt-24 border-t border-line bg-elev">
       {/* Newsletter band */}
       {showNewsletter && (
-      <div className="border-b border-line bg-ink text-white dark:bg-black">
+      <div className="border-b border-line bg-gold-soft text-fg">
         <div className="container-x flex flex-col items-start justify-between gap-6 py-12 lg:flex-row lg:items-center">
           <div>
             <p className="eyebrow">Private list</p>
             <h3 className="mt-2 font-display text-2xl font-semibold sm:text-3xl">
-              Join the AURELIA circle
+              Join the Waleed Watches circle
             </h3>
-            <p className="mt-1.5 max-w-md text-sm text-stone-400">
+            <p className="mt-1.5 max-w-md text-sm text-muted">
               Early access to new releases, private sales and collector stories. No noise — one letter a month.
             </p>
           </div>
-          <NewsletterForm variant="dark" />
+          <NewsletterForm variant="light" />
         </div>
       </div>
       )}
@@ -60,14 +60,14 @@ export function Footer({ settings }: Props) {
       <div className="container-x grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-5">
         <div className="lg:col-span-2">
           <Link href="/" className="flex items-baseline gap-1">
-            <span className="font-display text-xl font-semibold tracking-[0.3em]">AURELIA</span>
+            <span className="font-display text-xl font-semibold tracking-[0.12em]">Waleed Watches</span>
             <span className="h-1.5 w-1.5 rounded-full bg-gold" />
           </Link>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted">
             {settings.store_tagline
               ? `${settings.store_tagline}. `
               : "Timeless instruments. "}
-            Independent watchmaking since 1998 — every AURELIA timepiece is inspected, numbered and delivered
+            Independent watchmaking since 1998 — every Waleed Watches timepiece is inspected, numbered and delivered
             with a five-year international warranty.
           </p>
           <ul className="mt-5 space-y-2 text-sm text-muted">
@@ -107,7 +107,7 @@ export function Footer({ settings }: Props) {
 
       <div className="border-t border-line">
         <div className="container-x flex flex-col items-center justify-between gap-3 py-5 text-xs text-muted sm:flex-row">
-          <p>© {year} {settings.store_name || "AURELIA"} Inc. All rights reserved.</p>
+          <p>© {year} {settings.store_name || "Waleed Watches"} Inc. All rights reserved.</p>
           <p className="flex items-center gap-4">
             <span>Secure payments</span>
             <span className="hidden sm:inline">·</span>

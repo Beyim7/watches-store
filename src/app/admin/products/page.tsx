@@ -174,7 +174,7 @@ export default function AdminProductsPage() {
                   <tr key={p.id} className="border-b border-line/70 transition hover:bg-elev/50">
                     <td className="px-5 py-3.5">
                       <div className="flex items-center gap-3">
-                        <span className="h-12 w-11 shrink-0 overflow-hidden rounded-lg bg-elev">
+                        <span className="h-12 w-11 shrink-0 overflow-hidden rounded-xl bg-elev">
                           {p.images[0] && (
                             // eslint-disable-next-line @next/next/no-img-element
                             <img src={p.images[0]} alt="" className="h-full w-full object-cover" />
@@ -232,20 +232,20 @@ export default function AdminProductsPage() {
                         <button
                           onClick={() => toggleActive(p)}
                           title={p.isActive ? "Deactivate" : "Activate"}
-                          className="rounded-lg border border-line p-2 text-muted transition hover:border-gold hover:text-gold"
+                          className="rounded-xl border border-line p-2 text-muted transition hover:border-gold hover:text-gold"
                         >
                           {p.isActive ? <Eye size={14} /> : <EyeOff size={14} />}
                         </button>
                         <Link
                           href={`/admin/products/${p.id}`}
-                          className="rounded-lg border border-line p-2 text-muted transition hover:border-gold hover:text-gold"
+                          className="rounded-xl border border-line p-2 text-muted transition hover:border-gold hover:text-gold"
                           title="Edit"
                         >
                           <Pencil size={14} />
                         </Link>
                         <button
                           onClick={() => setDeleteTarget(p)}
-                          className="rounded-lg border border-line p-2 text-muted transition hover:border-red-400 hover:text-red-500"
+                          className="rounded-xl border border-line p-2 text-muted transition hover:border-red-400 hover:text-red-500"
                           title="Delete"
                         >
                           <Trash2 size={14} />

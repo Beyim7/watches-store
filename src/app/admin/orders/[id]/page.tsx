@@ -193,7 +193,7 @@ export default function AdminOrderDetailPage({ params }: { params: Promise<{ id:
             <ul className="divide-y divide-line">
               {order.items.map((i) => (
                 <li key={i.id} className="flex items-center gap-4 px-5 py-4">
-                  <span className="h-16 w-14 shrink-0 overflow-hidden rounded-lg bg-elev">
+                  <span className="h-16 w-14 shrink-0 overflow-hidden rounded-xl bg-elev">
                     {i.image && (
                       // eslint-disable-next-line @next/next/no-img-element
                       <img src={i.image} alt="" className="h-full w-full object-cover" />

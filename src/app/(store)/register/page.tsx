@@ -40,7 +40,7 @@ function RegisterInner() {
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || "Could not create account");
-      toast.success("Welcome to AURELIA — your account is ready.");
+      toast.success("Welcome to Waleed Watches — your account is ready.");
       router.push(next);
       router.refresh();
     } catch (err) {
@@ -59,11 +59,11 @@ function RegisterInner() {
               <UserPlus size={20} />
             </div>
             <h1 className="font-display text-2xl font-semibold sm:text-3xl">Create your account</h1>
-            <p className="mt-1.5 text-sm text-muted">Join the AURELIA circle in under a minute</p>
+            <p className="mt-1.5 text-sm text-muted">Join the Waleed Watches circle in under a minute</p>
           </div>
 
           {error && (
-            <p className="mb-4 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm font-medium text-red-700 dark:border-red-900 dark:bg-red-950/40 dark:text-red-400">
+            <p className="mb-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-medium text-red-700 dark:border-red-900 dark:bg-red-950/40 dark:text-red-400">
               {error}
             </p>
           )}

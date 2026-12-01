@@ -13,7 +13,7 @@ let cached: string | null = null;
 
 export function resolveDataDir(): string {
   if (cached) return cached;
-  const candidates = [path.join(process.cwd(), "data"), path.join("/tmp", "aurelia-data")];
+  const candidates = [path.join(process.cwd(), "data"), path.join("/tmp", "waleed-data")];
   let lastError: unknown;
   for (const dir of candidates) {
     try {

@@ -185,7 +185,7 @@ function TrackInner() {
             <ul className="mt-4 space-y-3.5">
               {order.items.map((i, idx) => (
                 <li key={idx} className="flex items-center gap-3.5">
-                  <span className="h-16 w-14 shrink-0 overflow-hidden rounded-lg bg-elev">
+                  <span className="h-16 w-14 shrink-0 overflow-hidden rounded-xl bg-elev">
                     {i.image && (
                       // eslint-disable-next-line @next/next/no-img-element
                       <img src={i.image} alt="" className="h-full w-full object-cover" />
