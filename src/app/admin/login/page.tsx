@@ -43,8 +43,8 @@ export default function AdminLoginPage() {
 
       <div className="relative w-full max-w-md">
         <div className="mb-7 text-center">
-          <Link href="/" className="font-display text-2xl font-semibold tracking-[0.12em] text-white">
-            Waleed Watches
+          <Link href="/" className="font-display text-2xl font-semibold tracking-[0.3em] text-white">
+            AURELIA
             <span className="ml-0.5 inline-block h-1.5 w-1.5 rounded-full bg-gold align-middle" />
           </Link>
           <p className="mt-3 flex items-center justify-center gap-2 text-[11px] font-bold uppercase tracking-[0.26em] text-gold-light">
@@ -61,7 +61,7 @@ export default function AdminLoginPage() {
           </p>
 
           {error && (
-            <p className="mt-5 rounded-xl border border-red-500/40 bg-red-500/15 px-4 py-3 text-sm font-medium text-red-300">
+            <p className="mt-5 rounded-lg border border-red-500/40 bg-red-500/15 px-4 py-3 text-sm font-medium text-red-300">
               {error}
             </p>
           )}
@@ -74,10 +74,10 @@ export default function AdminLoginPage() {
               <input
                 type="email"
                 required
-                className="w-full rounded-xl border border-white/15 bg-white/10 px-4 py-3 text-sm text-white outline-none transition placeholder:text-stone-500 focus:border-gold focus:ring-2 focus:ring-gold/30"
+                className="w-full rounded-lg border border-white/15 bg-white/10 px-4 py-3 text-sm text-white outline-none transition placeholder:text-stone-500 focus:border-gold focus:ring-2 focus:ring-gold/30"
                 value={form.email}
                 onChange={(e) => setForm((f) => ({ ...f, email: e.target.value }))}
-                placeholder="admin@waleedwatches.com"
+                placeholder="admin@aurelia.watch"
                 autoComplete="username"
               />
             </label>
@@ -89,7 +89,7 @@ export default function AdminLoginPage() {
                 <input
                   type={show ? "text" : "password"}
                   required
-                  className="w-full rounded-xl border border-white/15 bg-white/10 px-4 py-3 pr-11 text-sm text-white outline-none transition placeholder:text-stone-500 focus:border-gold focus:ring-2 focus:ring-gold/30"
+                  className="w-full rounded-lg border border-white/15 bg-white/10 px-4 py-3 pr-11 text-sm text-white outline-none transition placeholder:text-stone-500 focus:border-gold focus:ring-2 focus:ring-gold/30"
                   value={form.password}
                   onChange={(e) => setForm((f) => ({ ...f, password: e.target.value }))}
                   placeholder="••••••••"
@@ -116,8 +116,8 @@ export default function AdminLoginPage() {
             </button>
           </form>
 
-          <p className="mt-5 rounded-xl bg-white/5 px-4 py-3 text-center font-mono text-xs text-stone-400">
-            demo: admin@waleedwatches.com · Admin@1234
+          <p className="mt-5 rounded-lg bg-white/5 px-4 py-3 text-center font-mono text-xs text-stone-400">
+            demo: admin@aurelia.watch · Admin@1234
           </p>
         </div>
 

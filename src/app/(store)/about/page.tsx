@@ -6,14 +6,14 @@ export const dynamic = "force-dynamic";
 
 export default function AboutPage() {
   const milestones = [
-    { year: "1998", title: "The first workshop", body: "Waleed Watches is founded above a jewellery atelier in Geneva with a team of five watchmakers." },
+    { year: "1998", title: "The first workshop", body: "AURELIA is founded above a jewellery atelier in Geneva with a team of five watchmakers." },
     { year: "2007", title: "The Abyss line", body: "Our first in-house diver rated to 300 m becomes a cult favourite among collectors." },
     { year: "2016", title: "Global delivery", body: "Direct-to-collector shipping launches across 40 countries with white-glove logistics." },
     { year: "2026", title: "The Obsidian Reserve", body: "Our most refined automatic to date — individually numbered and individually inspected." },
   ];
 
   const values = [
-    { icon: Timer, title: "Precision first", body: "Every movement is regulated in five positions and tested for 15 days before it earns the Waleed Watches seal." },
+    { icon: Timer, title: "Precision first", body: "Every movement is regulated in five positions and tested for 15 days before it earns the AURELIA seal." },
     { icon: Gem, title: "Honest materials", body: "Sapphire crystal, 316L steel and certified leather — no shortcuts, no plated substitutes." },
     { icon: HeartHandshake, title: "Lifetime care", body: "Free pressure tests, discounted servicing and a five-year international warranty on every piece." },
     { icon: Award, title: "Limited by choice", body: "We produce in small batches so quality stays consistent and your watch stays uncommon." },
@@ -22,18 +22,18 @@ export default function AboutPage() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative overflow-hidden bg-elev text-fg">
+      <section className="relative overflow-hidden bg-ink text-white dark:bg-black">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/products/p-04.jpg" alt="" className="absolute inset-0 h-full w-full object-cover object-right opacity-90" />
-        <div className="absolute inset-0 bg-gradient-to-r from-elev via-elev/90 to-transparent" />
+        <img src="/products/p-04.jpg" alt="" className="absolute inset-0 h-full w-full object-cover object-right opacity-45" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black via-black/85 to-transparent" />
         <div className="container-x relative py-20 sm:py-28">
           <Reveal>
-            <p className="eyebrow">Our story</p>
+            <p className="eyebrow text-gold-light">Our story</p>
             <h1 className="mt-4 max-w-2xl font-display text-4xl font-semibold sm:text-5xl lg:text-6xl">
               Instruments for a life
-              <span className="block italic text-gold">measured in moments.</span>
+              <span className="block italic text-gold-light">measured in moments.</span>
             </h1>
-            <p className="mt-5 max-w-xl leading-relaxed text-muted">
+            <p className="mt-5 max-w-xl leading-relaxed text-stone-300">
               For more than two decades we have built watches the slow way — small batches, human
               hands, and an obsession with the details nobody is supposed to notice.
             </p>
@@ -65,7 +65,7 @@ export default function AboutPage() {
         <Reveal>
           <div className="relative overflow-hidden rounded-2xl">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/products/p-08.jpg" alt="Vintage-inspired Waleed Watches timepiece" className="w-full object-cover" />
+            <img src="/products/p-08.jpg" alt="Vintage-inspired AURELIA timepiece" className="w-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
           </div>
         </Reveal>
@@ -75,7 +75,7 @@ export default function AboutPage() {
             We would rather make 400 watches perfectly than 40,000 adequately.
           </h2>
           <p className="mt-5 leading-relaxed text-muted">
-            Each Waleed Watches begins as a block of steel and a conversation about proportion. Our
+            Each AURELIA begins as a block of steel and a conversation about proportion. Our
             designers obsess over the ratio between bezel and dial; our watchmakers hand-decage
             bridges that will never be seen without a loupe. The result is a watch that feels
             considered the moment it touches your wrist.

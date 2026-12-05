@@ -6,7 +6,7 @@ export function WhatsAppButton({ number, name }: { number?: string; name?: strin
   if (!number) return null;
   const digits = number.replace(/\D/g, "");
   const href = `https://wa.me/${digits}?text=${encodeURIComponent(
-    `Hello ${name || "Waleed Watches"}! I have a question about your watches.`
+    `Hello ${name || "AURELIA"}! I have a question about your watches.`
   )}`;
 
   return (

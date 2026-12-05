@@ -40,17 +40,17 @@ export default function CollectionsPage() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative overflow-hidden bg-elev text-fg">
+      <section className="relative overflow-hidden bg-ink text-white dark:bg-black">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/products/p-01.jpg" alt="" className="absolute inset-0 h-full w-full object-cover opacity-90" />
-        <div className="absolute inset-0 bg-gradient-to-r from-elev via-elev/90 to-transparent" />
+        <img src="/products/p-01.jpg" alt="" className="absolute inset-0 h-full w-full object-cover opacity-40" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-transparent" />
         <div className="container-x relative py-20 sm:py-28">
           <Reveal>
-            <p className="eyebrow">Explore</p>
+            <p className="eyebrow text-gold-light">Explore</p>
             <h1 className="mt-4 max-w-xl font-display text-4xl font-semibold sm:text-5xl lg:text-6xl">
               The collections
             </h1>
-            <p className="mt-4 max-w-lg text-muted">
+            <p className="mt-4 max-w-lg text-stone-300">
               Nine distinct edits — from haute horlogerie to tool watches — each curated by our
               buying team and restocked weekly.
             </p>

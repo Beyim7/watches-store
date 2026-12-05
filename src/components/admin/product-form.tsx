@@ -325,7 +325,7 @@ export function ProductForm({ product }: { product?: ProductDTO }) {
                   <button
                     type="button"
                     onClick={() => set("colors", form.colors.filter((_, idx) => idx !== i))}
-                    className="rounded-xl border border-line p-2.5 text-muted hover:text-red-500"
+                    className="rounded-lg border border-line p-2.5 text-muted hover:text-red-500"
                     aria-label="Remove color"
                   >
                     <X size={14} />
@@ -411,7 +411,7 @@ export function ProductForm({ product }: { product?: ProductDTO }) {
                   <button
                     type="button"
                     onClick={() => set("specs", form.specs.filter((_, idx) => idx !== i))}
-                    className="rounded-xl border border-line p-2.5 text-muted hover:text-red-500"
+                    className="rounded-lg border border-line p-2.5 text-muted hover:text-red-500"
                     aria-label="Remove spec"
                   >
                     <X size={14} />
@@ -490,7 +490,7 @@ function CategoryList({
           <label
             key={c.id}
             className={cn(
-              "flex cursor-pointer items-center gap-2.5 rounded-xl border px-3 py-2.5 text-sm transition",
+              "flex cursor-pointer items-center gap-2.5 rounded-lg border px-3 py-2.5 text-sm transition",
               checked ? "border-gold bg-gold-soft dark:bg-gold/10" : "border-line hover:border-gold/50"
             )}
           >

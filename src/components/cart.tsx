@@ -225,7 +225,7 @@ export function CartDrawer() {
                           <Link
                             href={`/product/${item.slug}`}
                             onClick={() => setOpen(false)}
-                            className="h-24 w-20 shrink-0 overflow-hidden rounded-xl bg-elev"
+                            className="h-24 w-20 shrink-0 overflow-hidden rounded-lg bg-elev"
                           >
                             {/* eslint-disable-next-line @next/next/no-img-element */}
                             <img
@@ -292,7 +292,7 @@ export function CartDrawer() {
 
                 <div className="border-t border-line px-5 py-4">
                   {coupon && (
-                    <div className="mb-3 flex items-center justify-between rounded-xl bg-gold-soft px-3 py-2 text-sm">
+                    <div className="mb-3 flex items-center justify-between rounded-lg bg-gold-soft px-3 py-2 text-sm">
                       <span className="flex items-center gap-2 text-gold-dark dark:text-gold-light">
                         <Tag size={14} /> {coupon.code} applied
                       </span>

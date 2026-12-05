@@ -148,7 +148,7 @@ export default function AdminDashboard() {
             <div className="rounded-2xl border border-line bg-card p-4 transition hover:shadow-card sm:p-5">
               <div className="flex items-start justify-between gap-2">
                 <p className="text-[11px] font-bold uppercase tracking-wider text-muted">{c.label}</p>
-                <span className={cn("rounded-xl bg-elev p-2", c.tone)}>
+                <span className={cn("rounded-lg bg-elev p-2", c.tone)}>
                   <c.icon size={15} />
                 </span>
               </div>

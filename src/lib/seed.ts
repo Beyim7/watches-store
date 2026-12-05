@@ -9,9 +9,9 @@ function ago(days: number, hours = 0): string {
 }
 
 const DEFAULT_SETTINGS: Record<string, string> = {
-  store_name: "Waleed Watches",
+  store_name: "AURELIA",
   store_tagline: "Timeless Instruments",
-  store_email: "hello@waleedwatches.com",
+  store_email: "concierge@aurelia.watch",
   store_phone: "+1 (800) 555-0199",
   store_whatsapp: "15551234567",
   store_address: "584 Fifth Avenue, New York, NY 10036, USA",
@@ -23,7 +23,7 @@ const DEFAULT_SETTINGS: Record<string, string> = {
   cod_enabled: "1",
   bank_enabled: "1",
   bank_details:
-    "First Metropolitan Bank\nAccount name: Waleed Watches Inc.\nAccount number: 0000 1234 5678\nSWIFT: FMTBUS00",
+    "First Metropolitan Bank\nAccount name: AURELIA Inc.\nAccount number: 0000 1234 5678\nSWIFT: FMTBUS00",
   low_stock_threshold: "5",
   homepage_sections: JSON.stringify({
     whyUs: true,
@@ -603,7 +603,7 @@ export function runSeed(db: DB) {
     const adminHash = bcrypt.hashSync("Admin@1234", 10);
     const custHash = bcrypt.hashSync("Customer@123", 10);
     const adminId = Number(
-      userStmt.run("admin@waleedwatches.com", adminHash, "Alexandra Reyes", "+1 (800) 555-0100", "admin", "#b08d57", ago(120)).lastInsertRowid
+      userStmt.run("admin@aurelia.watch", adminHash, "Alexandra Reyes", "+1 (800) 555-0100", "admin", "#b08d57", ago(120)).lastInsertRowid
     );
     const customers = [
       { email: "sara.khan@example.com", name: "Sara Khan", phone: "+92 300 1234567", color: "#8a6d43", city: "Lahore", country: "Pakistan", line1: "24-B Gulberg III, Main Boulevard", postal: "54660" },
@@ -816,7 +816,7 @@ export function runSeed(db: DB) {
       `INSERT INTO testimonials (name, role, quote, rating, sort_order, is_active)
        VALUES (?, ?, ?, ?, ?, 1)`
     );
-    testStmt.run("Sarah Whitfield", "Collector, London", "The packaging, the finishing, the attention to detail — Waleed Watches delivers an experience that rivals houses ten times the price.", 5, 0);
+    testStmt.run("Sarah Whitfield", "Collector, London", "The packaging, the finishing, the attention to detail — AURELIA delivers an experience that rivals houses ten times the price.", 5, 0);
     testStmt.run("Daniel Okonkwo", "Engineer, Lagos", "I ordered on Monday and my Abyss Diver arrived Thursday. The team even called to confirm sizing. Impeccable service.", 5, 1);
     testStmt.run("Priya Raman", "Architect, Dubai", "My Pearl Radiance gets complimented every single day. The mother-of-pearl dial is even more beautiful in person.", 5, 2);
     testStmt.run("Marcus Keller", "Photographer, Berlin", "The Heritage 1957 has become my signature piece. Understained, accurate, and it ages beautifully.", 4, 3);

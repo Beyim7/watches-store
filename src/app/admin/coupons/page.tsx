@@ -202,20 +202,20 @@ export default function AdminCouponsPage() {
                       <div className="flex justify-end gap-1.5">
                         <button
                           onClick={() => toggle(c)}
-                          className="rounded-xl border border-line px-3 py-2 text-[11px] font-semibold text-muted hover:border-gold hover:text-gold"
+                          className="rounded-lg border border-line px-3 py-2 text-[11px] font-semibold text-muted hover:border-gold hover:text-gold"
                         >
                           {c.isActive ? "Pause" : "Activate"}
                         </button>
                         <button
                           onClick={() => setDraft(c)}
-                          className="rounded-xl border border-line p-2 text-muted hover:border-gold hover:text-gold"
+                          className="rounded-lg border border-line p-2 text-muted hover:border-gold hover:text-gold"
                           aria-label="Edit"
                         >
                           <Pencil size={14} />
                         </button>
                         <button
                           onClick={() => setDeleteTarget(c)}
-                          className="rounded-xl border border-line p-2 text-muted hover:border-red-400 hover:text-red-500"
+                          className="rounded-lg border border-line p-2 text-muted hover:border-red-400 hover:text-red-500"
                           aria-label="Delete"
                         >
                           <Trash2 size={14} />
