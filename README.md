@@ -1,4 +1,4 @@
-# Waleed Watches — Premium Watch Store
+# AURELIA — Premium Watch Store
 
 A complete, production-ready luxury e-commerce store for watches: customer storefront,
 customer accounts, and a secure manager/admin dashboard — built on Next.js 15 (App Router),
@@ -26,7 +26,7 @@ npm start
 
 | Role     | Email                  | Password        |
 | -------- | ---------------------- | --------------- |
-| Admin    | `admin@waleedwatches.com`  | `Admin@1234`    |
+| Admin    | `admin@aurelia.watch`  | `Admin@1234`    |
 | Customer | `sara.khan@example.com`| `Customer@123`  |
 
 Admin login: **/admin/login** · Storefront: **/**

@@ -192,7 +192,7 @@ export default function OrdersPage() {
                     <ul className="space-y-3">
                       {detail.items.map((i, idx) => (
                         <li key={idx} className="flex items-center gap-3.5">
-                          <span className="h-14 w-12 shrink-0 overflow-hidden rounded-xl bg-elev">
+                          <span className="h-14 w-12 shrink-0 overflow-hidden rounded-lg bg-elev">
                             {i.image && (
                               // eslint-disable-next-line @next/next/no-img-element
                               <img src={i.image} alt="" className="h-full w-full object-cover" />

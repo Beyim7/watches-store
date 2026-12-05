@@ -30,5 +30,5 @@ export async function POST(req: NextRequest) {
     link: "/admin/content",
   });
 
-  return json({ ok: true, message: "Welcome to Waleed Watches. Check your inbox for your first privilege." }, { status: 201 });
+  return json({ ok: true, message: "Welcome to AURELIA. Check your inbox for your first privilege." }, { status: 201 });
 }

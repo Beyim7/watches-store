@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     title: `${product.brand} ${product.name}`,
     description: product.description.slice(0, 155),
     openGraph: {
-      title: `${product.brand} ${product.name} | Waleed Watches`,
+      title: `${product.brand} ${product.name} | AURELIA`,
       description: product.description.slice(0, 155),
       images: product.images[0] ? [{ url: product.images[0] }] : [],
     },

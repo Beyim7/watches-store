@@ -318,7 +318,7 @@ export function CheckoutClient({
           <ul className="mt-4 space-y-3.5 border-b border-line pb-5">
             {items.map((i) => (
               <li key={`${i.productId}-${i.color}-${i.size}`} className="flex gap-3">
-                <span className="relative h-16 w-14 shrink-0 overflow-hidden rounded-xl bg-bg">
+                <span className="relative h-16 w-14 shrink-0 overflow-hidden rounded-lg bg-bg">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={i.image} alt="" className="h-full w-full object-cover" />
                   <span className="absolute -right-1 -top-1 flex h-5 min-w-5 items-center justify-center rounded-full bg-gold px-1 text-[10px] font-bold text-white">
@@ -339,7 +339,7 @@ export function CheckoutClient({
           </ul>
 
           {coupon && (
-            <div className="mt-4 flex items-center justify-between rounded-xl bg-gold-soft px-3 py-2.5 text-sm">
+            <div className="mt-4 flex items-center justify-between rounded-lg bg-gold-soft px-3 py-2.5 text-sm">
               <span className="flex items-center gap-2 font-semibold text-gold-dark dark:text-gold">
                 <Tag size={14} /> {coupon.code}
               </span>
@@ -382,7 +382,7 @@ export function CheckoutClient({
           </div>
 
           {error && (
-            <p className="mt-4 rounded-xl border border-red-200 bg-red-50 px-3 py-2.5 text-sm font-medium text-red-700 dark:border-red-900 dark:bg-red-950/40 dark:text-red-400">
+            <p className="mt-4 rounded-lg border border-red-200 bg-red-50 px-3 py-2.5 text-sm font-medium text-red-700 dark:border-red-900 dark:bg-red-950/40 dark:text-red-400">
               {error}
             </p>
           )}
